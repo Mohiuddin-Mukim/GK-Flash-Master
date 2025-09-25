@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.GKFlashMaster" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="alertDialogTheme">@style/AlertDialogCustomTheme</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="postSplashScreenTheme">@style/Base.Theme.GKFlashMaster</item>
+
+    </style>
+
+
+
+    <style name="AlertDialogCustomTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/DialogButtonBlackText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogButtonBlackText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/DialogButtonBlackText</item>
+    </style>
+
+    <style name="DialogButtonBlackText" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+
+</resources>

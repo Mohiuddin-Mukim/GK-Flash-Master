@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:viewportWidth="3500"
+    android:viewportHeight="3500"
+    android:width="96dp"
+    android:height="96dp">
+
+    <group
+        android:name="animationGroup"
+        android:pivotX="1750"
+        android:pivotY="1750"
+        >
+        <path
+            android:fillColor="#FFFFFF"  android:pathData="M 1750 250 C 900 250 250 900 250 1750 C 250 2600 900 3250 1750 3250 C 2400 3250 2900 2850 3100 2300 L 2600 2300 C 2450 2650 2000 2900 1750 2900 C 1100 2900 600 2400 600 1750 C 600 1100 1100 600 1750 600 C 2000 600 2250 700 2400 900 L 2400 1750 L 1750 1750 L 1750 2300 L 2950 2300 L 2950 1750 L 2950 900 L 3250 900 L 3250 1750 C 3250 2700 2500 3400 1750 3400 C 850 3400 150 2700 150 1750 C 150 850 850 150 1750 150 Z"
+            />
+        <path
+            android:fillColor="#00BCD4"  android:pathData="M 1900 1000 L 1900 2500 L 2100 2500 L 2100 1800 L 2700 2500 L 2900 2500 L 2400 1750 L 2900 1000 L 2700 1000 L 2100 1700 L 2100 1000 Z"
+            />
+        <path
+            android:fillColor="#FFD700"  android:pathData="M1750 1750 l 300 600 l -400 0 l 300 600 l -500 -800 l 200 -400 Z"
+            />
+        <path
+            android:strokeColor="#CCCCCC"  android:strokeWidth="50"       android:fillColor="#00000000"  android:pathData="M1750 1750 m -1500, 0 a 1500,1500 0 1,0 3000,0 a 1500,1500 0 1,0 -3000,0"
+            />
+
+    </group>
+</vector>
